@@ -1,0 +1,25 @@
+{"timestamp":"2026-04-03T08:09:09.735044Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-03T08:09:09.735418Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/youtube_trends.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-03T08:09:09.755615Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/youtube_trends.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-04-03T08:09:09.755718Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/youtube_trends.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-04-03T08:09:09.770191Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.770313Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.770396Z","level":"info","event":"Current task name:feature_tunner","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.770446Z","level":"info","event":"Dag name:youtube_trends","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804155Z","level":"info","event":"0      2018-04-01","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804255Z","level":"info","event":"1      2018-04-01","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804303Z","level":"info","event":"2      2018-04-01","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804344Z","level":"info","event":"3      2018-04-01","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804384Z","level":"info","event":"4      2018-04-01","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804422Z","level":"info","event":"          ...","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804459Z","level":"info","event":"4802   2018-05-11","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804497Z","level":"info","event":"4803   2018-05-13","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804538Z","level":"info","event":"4804   2018-05-15","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804577Z","level":"info","event":"4805   2018-05-16","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804614Z","level":"info","event":"4806   2018-05-16","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.804653Z","level":"info","event":"Name: trending_date, Length: 4807, dtype: datetime64[us]","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.822401Z","level":"info","event":"Done. Returned value was: /tmp/yt_trends.parquet","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-03T08:09:09.822586Z","level":"info","event":"Pushing xcom","ti":"RuntimeTaskInstance(id=UUID('019d5263-88c6-7f20-9be2-4c978745d7f6'), task_id='feature_tunner', dag_id='youtube_trends', run_id='manual__2026-04-03T08:09:08.019722+00:00', try_number=1, dag_version_id=UUID('019d5263-34b0-7a02-87c2-feada7524caf'), map_index=-1, hostname='6dcf890b905d', context_carrier={}, task=<Task(_PythonDecoratedOperator): feature_tunner>, bundle_instance=LocalDagBundle(name=dags-folder), max_tries=0, start_date=datetime.datetime(2026, 4, 3, 8, 9, 9, 521284, tzinfo=datetime.timezone.utc), end_date=None, state=<TaskInstanceState.RUNNING: 'running'>, is_mapped=False, rendered_map_index=None)","logger":"task","filename":"task_runner.py","lineno":1522}
+{"timestamp":"2026-04-03T08:09:09.837687Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.837774Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-03T08:09:09.837880Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): feature_tunner>","logger":"task.stdout"}

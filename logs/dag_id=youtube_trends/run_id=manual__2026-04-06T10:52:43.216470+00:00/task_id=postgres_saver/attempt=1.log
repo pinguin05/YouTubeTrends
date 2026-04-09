@@ -1,0 +1,12 @@
+{"timestamp":"2026-04-06T10:52:47.965421Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-04-06T10:52:47.965782Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/youtube_trends.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-04-06T10:52:48.874250Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/youtube_trends.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-04-06T10:52:48.874345Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/youtube_trends.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-04-06T10:52:48.891439Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-04-06T10:52:48.891563Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-04-06T10:52:48.891642Z","level":"info","event":"Current task name:postgres_saver","logger":"task.stdout"}
+{"timestamp":"2026-04-06T10:52:48.891690Z","level":"info","event":"Dag name:youtube_trends","logger":"task.stdout"}
+{"timestamp":"2026-04-06T10:52:51.938443Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-06T10:52:51.947370Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-04-06T10:52:51.947453Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-04-06T10:52:51.947610Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): postgres_saver>","logger":"task.stdout"}
